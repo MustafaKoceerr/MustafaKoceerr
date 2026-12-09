@@ -13,6 +13,7 @@
 - ⚙️ Writing the backends too: Cloudflare Workers, Fastify, PostgreSQL
 - 🏠 Running my own self-hosted deployment platform (Coolify, Docker, Cloudflare Tunnel)
 - 🐏 Building my apps under **KocerLabs**
+- 💼 **Open to product engineer roles**: mobile, web or backend, remote or in Türkiye
 
 ### 🚀 Projects
 
@@ -21,6 +22,8 @@
 - 🖼️ **GalleryCleaner**: on-device AI that finds similar, blurry and screenshot photos. Closed beta.
 - 📝 **TileNotes**: notes app with my own sync backend. In progress.
 - 🧩 **[compose-theme-manager](https://github.com/MustafaKoceerr/compose-theme-manager)** and **[compose-language-manager](https://github.com/MustafaKoceerr/compose-language-manager)**: small Compose libraries on JitPack.
+- 🧱 **[Compose-Dynamic-Photo-Grid](https://github.com/MustafaKoceerr/Compose-Dynamic-Photo-Grid)**: aspect-ratio-aware photo grid built on a custom Compose `Layout`, unit and UI tested.
+- 🎬 **[MovieAppFeatureBased](https://github.com/MustafaKoceerr/MovieAppFeatureBased)**: offline-first movie app with Room, Paging 3, Hilt and a tested MVVM setup.
 
 ### 🛠️ Stack
 
