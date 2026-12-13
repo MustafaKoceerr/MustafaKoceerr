@@ -5,30 +5,30 @@
   </picture>
 </p>
 
-<h2 align="center">Hi, I'm Mustafa 👋</h2>
+## Hi, I'm Mustafa
 
-<p align="center">Product Engineer building Android and iOS apps and the backends behind them, end to end.</p>
+I'm an Android engineer. Kotlin and Jetpack Compose are what I write by hand, and I run my own server for everything my apps need behind them.
 
-- 📱 Shipping Kotlin Multiplatform and native Android apps to Google Play
-- ⚙️ Writing the backends too: Cloudflare Workers, Fastify, PostgreSQL
-- 🏠 Running my own self-hosted deployment platform (Coolify, Docker, Cloudflare Tunnel)
-- 🐏 Building my apps under **KocerLabs**
-- 💼 **Open to product engineer roles**: mobile, web or backend, remote or in Türkiye
+For web and backend code I work with AI tools. I read what goes out, deploy it myself and fix it when it breaks, but Android is where I can start from an empty file.
 
-### 🚀 Projects
+I'm looking for a job: Android, product engineering, or server and infrastructure work. Remote or in Türkiye.
 
-- 🌙 **[JustRelax](https://github.com/MustafaKoceerr/JustRelax)**: relaxing sounds app for Android and iOS from a shared KMP core. Live on Google Play.
-- 📄 **TilePDF**: PDF reader and editor on a custom PDFium build (C++/JNI) with a tile renderer. Closed beta.
-- 🖼️ **GalleryCleaner**: on-device AI that finds similar, blurry and screenshot photos. Closed beta.
-- 📝 **TileNotes**: notes app with my own sync backend. In progress.
-- 🧩 **[compose-theme-manager](https://github.com/MustafaKoceerr/compose-theme-manager)** and **[compose-language-manager](https://github.com/MustafaKoceerr/compose-language-manager)**: small Compose libraries on JitPack.
-- 🧱 **[Compose-Dynamic-Photo-Grid](https://github.com/MustafaKoceerr/Compose-Dynamic-Photo-Grid)**: aspect-ratio-aware photo grid built on a custom Compose `Layout`, unit and UI tested.
-- 🎬 **[MovieAppFeatureBased](https://github.com/MustafaKoceerr/MovieAppFeatureBased)**: offline-first movie app with Room, Paging 3, Hilt and a tested MVVM setup.
+### Apps
 
-### 🛠️ Stack
+- **[JustRelax](https://github.com/MustafaKoceerr/JustRelax)**: relaxing sounds app for Android and iOS on a shared Kotlin Multiplatform core. Live on Google Play.
+- **TilePDF**: PDF reader and editor. It runs on my own PDFium build ([fork](https://github.com/MustafaKoceerr/pdfium-binaries), C++/JNI) and renders pages as tiles. Closed beta.
+- **GalleryCleaner**: finds similar, blurry and screenshot photos on the device, without uploading anything. Closed beta.
 
-Kotlin · Jetpack Compose · Kotlin Multiplatform · Swift/SwiftUI · TypeScript · Cloudflare Workers · Fastify · PostgreSQL · Docker · C++/JNI
+### Smaller Android work
 
-### 📫 Links
+- **[compose-theme-manager](https://github.com/MustafaKoceerr/compose-theme-manager)** and **[compose-language-manager](https://github.com/MustafaKoceerr/compose-language-manager)**: two small Compose libraries on JitPack, for theme and in-app language switching.
+- **[Compose-Dynamic-Photo-Grid](https://github.com/MustafaKoceerr/Compose-Dynamic-Photo-Grid)**: a photo grid that respects aspect ratios, built on a custom Compose `Layout`.
+- **[MovieAppFeatureBased](https://github.com/MustafaKoceerr/MovieAppFeatureBased)**: offline-first movie app with Room, Paging 3 and Hilt, with unit and UI tests.
 
-🌐 [mustafakoceerr.com](https://mustafakoceerr.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mustafakoceerr/) · ✍️ [Medium](https://medium.com/@mustafakoceerr)
+### My server
+
+One Ubuntu VPS with Coolify and Docker. No app publishes a port: traffic comes in through Cloudflare Tunnel, and databases are reachable only on the internal Docker network. [mustafakoceerr.com](https://mustafakoceerr.com) runs there.
+
+### Contact
+
+[mustafakoceerr.com](https://mustafakoceerr.com) · [LinkedIn](https://www.linkedin.com/in/mustafakoceerr/) · [Medium](https://medium.com/@mustafakoceerr)
